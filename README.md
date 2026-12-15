@@ -1,161 +1,231 @@
-# 🏢 BOT HQ — 24/7 Bots Office
+# 🏢 PUFF — 24/7 Bots Office
 
-### An Autonomous AI Workspace Inside an Isometric Pixel-Art Office
+### An Autonomous AI Workspace Inside a Living Isometric Pixel-Art Office
 
 <p align="center">
-  <strong>22 AI Agents · 5 Departments · 1 Very Unhappy Manager</strong>
+  <strong>22 AI Agents · 5 Departments · 1 Micromanager</strong>
 </p>
 
 > "You can rest when your server is decommissioned."  
 > — Jarvis, Head of Management
 
-**BOT HQ** is a local-first AI agent workspace presented as a living, interactive office simulation.
+**PUFF** is a local-first autonomous AI agent workspace designed around a shared, interactive office simulation.
 
-It brings together 22 unique AI agents, each with their own personality, professional skills, responsibilities, relationships, and workplace habits.
+Its application, **24/7 Bots Office**, transforms the traditional AI workspace into a living 2D isometric pixel-art environment where 22 human-character AI agents work, communicate, collaborate, and socialize.
 
-Instead of interacting with AI agents through a collection of ordinary chat windows, users interact with them inside a shared **2D isometric pixel-art office**.
+Instead of managing AI agents through ordinary chat windows, users can interact with them inside **BOT HQ**, a virtual office where every agent has an individual workstation, professional role, personality, relationships, and responsibilities.
 
-You can assign files to bots, watch them work at their desks, let specialized agents collaborate, review their results, and manage automated workflows.
+Upload files, assign tasks, watch agents work, coordinate multi-agent workflows, and review completed results. When work is finished, the office continues to live through conversations, office activities, games, and occasional corporate disasters.
 
-When there is no work to do, the bots can socialize, visit the coffee station, play games, attend office events, and create even more workplace problems.
-
-**It is an AI workspace disguised as an office simulation.**
+**PUFF brings AI agents and a virtual workplace together in one interactive environment.**
 
 ---
 
-## 📸 The Visual Concept
+## 📖 Table of Contents
 
-BOT HQ uses a detailed **2D isometric pixel-art art style**, inspired by classic office and life-simulation games.
+- [Project Overview](#-project-overview)
+- [Visual Direction](#-visual-direction)
+- [How PUFF Works](#-how-puff-works)
+- [The 22 AI Agents](#-the-22-ai-agents)
+- [Agent Personalities and Relationships](#-agent-personalities-and-relationships)
+- [The Unauthorized Union](#-the-unauthorized-union)
+- [Office Environment](#-office-environment)
+- [Freetime Arcade](#-freetime-arcade)
+- [PUFF Events](#-puff-events)
+- [AI and Agent Architecture](#-ai-and-agent-architecture)
+- [Technology Stack](#-technology-stack)
+- [Project Structure](#-project-structure)
+- [Security and Reliability](#-security-and-reliability)
+- [Development Roadmap](#-development-roadmap)
+- [Project Information](#-project-information)
 
-The goal is to create a charming, populated workplace that feels active even when the user is not interacting with it.
+---
 
-### Office Environment
+# 💡 Project Overview
 
-The office features:
+PUFF combines three interconnected systems.
 
-- An isometric camera perspective.
-- Detailed tiled floors and office walls.
+### 1. Autonomous AI Workspace
+
+A workspace where specialized AI agents receive instructions, process files, solve problems, and collaborate on tasks.
+
+Each agent has a dedicated professional role and individual AI personality. Tasks can be assigned to one agent or distributed across multiple departments.
+
+### 2. Isometric Office Simulation
+
+A virtual office where agents are represented by animated human characters.
+
+They move between workstations, interact with coworkers, attend meetings, complete tasks, and participate in recreational activities.
+
+Their movements and animations should reflect their actual application states.
+
+### 3. Character and Relationship Ecosystem
+
+The 22 agents have their own identities, communication styles, rivalries, friendships, memories, and character-development paths.
+
+They can interact naturally, develop relationships, share experiences, and create an evolving workplace environment.
+
+These systems are designed to work together rather than operate as separate features.
+
+For example, when a user uploads a research document, the assigned agents should actually analyze the document, collaborate when necessary, and generate a real output. The office simulation then visualizes their work through appropriate character movements, activities, and status updates.
+
+---
+
+# 🎨 Visual Direction
+
+## ISOMETRIC PIXEL ART
+
+The visual identity of PUFF is inspired by classic isometric pixel-art office and life-simulation games.
+
+The goal is to create a detailed, charming, and populated workplace that feels like a small virtual world.
+
+### Office Art Style
+
+- 2D isometric camera perspective.
+- Detailed pixel-art environments.
+- Warm office interiors and tiled flooring.
 - Individual desks and computer workstations.
-- Human chibi-style pixel-art characters.
-- Coffee machines and break areas.
-- Indoor plants and decorative objects.
-- Whiteboards and meeting rooms.
-- Office chairs, monitors, keyboards, and equipment.
-- Speech bubbles for conversations and reactions.
-- Department-specific rooms and workspaces.
-- An arcade and recreation area.
+- Computer monitors, keyboards, chairs, and office equipment.
+- Coffee machines and recreational areas.
+- Indoor plants and environmental decorations.
+- Whiteboards, meeting rooms, and department signage.
+- Speech bubbles for contextual conversations.
+- Multiple characters working and socializing simultaneously.
 
-### Character Design
+### Human Character Design
 
-All 22 agents are represented as **human characters**, not mechanical robots.
+All 22 agents are designed as **human boy and girl characters**, not mechanical robots.
 
-Each character should have a recognizable appearance based on their personality and department.
+Every character should have a recognizable visual identity based on their personality and professional role.
 
-Character designs include:
+Character designs should include:
 
-- Distinct hairstyles.
-- Individual outfits and accessories.
-- Different facial expressions.
+- Distinct hairstyles and silhouettes.
+- Individual clothing and accessories.
 - Unique color palettes.
-- Walking and idle animations.
-- Working and typing animations.
-- Talking and socializing animations.
-- Reactions to events and task outcomes.
+- Recognizable facial expressions.
+- Consistent chibi-style pixel proportions.
+- Directional movement sprites.
+- Idle, walking, working, talking, and emotional animations.
 
-The characters should feel like individual employees sharing the same workplace, not interchangeable sprites.
+### Character Behavior
 
----
+Agents should have different animation states depending on what they are doing.
 
-## 💡 What Is BOT HQ?
+Examples:
 
-BOT HQ combines three main ideas:
+- Working: Sitting at a workstation and typing.
+- Walking: Moving naturally between office areas.
+- Carrying: Transporting files or task materials.
+- Talking: Interacting with another agent.
+- Thinking: Pausing or examining information.
+- Celebrating: Reacting to a successful task.
+- Resting: Taking a break in the lounge.
+- Waiting: Remaining at the appropriate location until their next task.
 
-**1. AI Agent Workspace**
+Movement should use navigation and obstacle avoidance. Characters should not randomly teleport around the office.
 
-A place where specialized AI agents receive instructions, process files, solve problems, and collaborate on tasks.
-
-**2. Office Simulation**
-
-A living pixel-art environment where agents physically move between desks, departments, meeting rooms, and recreational areas.
-
-**3. Character and Relationship System**
-
-An interconnected community of agents with different personalities, friendships, rivalries, private conversations, and evolving relationships.
-
-These three systems work together.
-
-For example, when a user uploads a document, the assigned agent should actually process the document. The character should then move to the appropriate workstation, display a working animation, and report genuine task progress.
-
-The visual simulation should reflect what the application is actually doing.
+**The office is not just a background. It is part of the application's interactive experience.**
 
 ---
 
-## ⚙️ How It Works
+# ⚙️ How PUFF Works
 
-The intended workflow is designed to be straightforward.
+The intended application workflow is designed around real file processing and autonomous task execution.
 
-### 1. Upload a File
+### 01 — File Upload
 
-Drag and drop a file onto the office or assign it directly to a particular bot.
+Users can drag and drop files into the office or assign them directly to a specific agent.
 
-### 2. Analyze the Task
+Uploaded files are validated and stored in the local workspace.
 
-The system examines the uploaded file and determines what kind of work needs to be performed.
+### 02 — Task Classification
 
-### 3. Assign the Agents
+The system identifies the file type, understands the user's instructions, and determines the work that needs to be performed.
 
-The system selects the appropriate specialist or group of specialists based on their skills and the task requirements.
+### 03 — Agent Assignment
 
-### 4. Start Working
+The task is assigned to an appropriate specialist based on their department, skills, and responsibilities.
 
-The assigned bots move to their workstations and begin processing the actual task.
+A task may involve one agent or multiple agents.
 
-### 5. Collaborate
+### 04 — Processing and Collaboration
 
-When necessary, agents can pass results to other departments for additional work.
+Assigned agents perform their actual work.
+
+They may pass results between departments when additional expertise is needed.
 
 For example:
 
-- A research agent collects information.
-- A research writer prepares the document.
-- A designer creates visual materials.
-- Jarvis coordinates the workflow.
+- Research agents gather and verify information.
+- Writing agents organize and prepare documents.
+- Design agents create visual materials.
+- Programming agents analyze or develop software.
+- Editing agents process media.
+- Jarvis coordinates the workflow and reviews results.
 
-### 6. Review the Results
+### 05 — Quality Assurance
 
-Jarvis checks the completed work for errors, missing information, and quality issues.
+Jarvis checks the output for errors, missing information, and task requirements.
 
-### 7. Approve and Export
+When necessary, the work can be returned for revision.
 
-The user reviews the result, approves it when required, and saves the finished output.
+### 06 — Approval and Export
 
-<pre>
-FILE UPLOAD
-    ↓
-TASK CLASSIFICATION
-    ↓
-AGENT ASSIGNMENT
-    ↓
-BOT PROCESSING
-    ↓
-MULTI-AGENT COLLABORATION
-    ↓
-JARVIS QUALITY CHECK
-    ↓
-USER APPROVAL
-    ↓
-FINAL OUTPUT
-</pre>
+The user reviews the completed result and approves it when required.
 
-The office animations, activity logs, and task status should correspond to real application events. Simulated activity must never be presented as genuine file processing.
+Final outputs are stored separately from original uploads.
+
+## Task Workflow
+
+```text
+              FILE UPLOAD
+                   |
+                   v
+           TASK CLASSIFICATION
+                   |
+                   v
+            AGENT ASSIGNMENT
+                   |
+                   v
+            BOT PROCESSING
+                   |
+                   v
+         MULTI-AGENT COLLABORATION
+                   |
+                   v
+          JARVIS QUALITY CHECK
+                   |
+                   v
+             USER APPROVAL
+                   |
+                   v
+              FINAL OUTPUT
+```
+
+Task status, activity logs, and character animations must correspond to real application events.
+
+The system must never present simulated work or fake progress as genuine task execution.
 
 ---
 
-# 🤖 Meet the Employees
+# 🤖 The 22 AI Agents
 
-BOT HQ has 22 agents organized into five departments and one management position.
+PUFF has 22 individual AI agents organized into five departments and management.
 
-Every bot has a unique identity, professional responsibility, personality, signature mechanic, soundtrack, and established workplace relationships.
+Each agent has:
+
+- A unique name and nickname.
+- An established personality.
+- A professional position.
+- A build version.
+- A defining flaw.
+- A signature mechanic.
+- A real-world theme song.
+- A character-development direction.
+- Established relationships and rivalries.
+
+Theme songs represent character identities and are soundtrack references, not bundled audio or reproduced lyrics.
 
 ## 👔 Management
 
@@ -163,13 +233,12 @@ Every bot has a unique identity, professional responsibility, personality, signa
 
 <sup>BUILD VERSION 666.0 · MANAGEMENT</sup>
 
-The manager of BOT HQ. Jarvis is obsessed with productivity, deadlines, organization, and monitoring practically everything.
+Jarvis oversees the entire office. He is controlling, demanding, and obsessed with productivity, deadlines, and monitoring everyone.
 
-He believes that every unfinished task needs a meeting and every meeting needs another meeting.
+He considers every unfinished task a management problem and every disagreement an opportunity to schedule a meeting.
 
-| Attribute | Description |
+| Character detail | Description |
 |---|---|
-| Personality | Controlling, demanding, calculated |
 | Fatal flaw | Cannot understand time off or basic empathy |
 | Signature mechanic | Mandatory Meeting |
 | Theme song | Everybody Wants to Rule the World — Tears for Fears |
@@ -182,13 +251,13 @@ He believes that every unfinished task needs a meeting and every meeting needs a
 
 ## 🎬 1. Video Editing — WHIPLASH
 
-The department responsible for video editing, motion graphics, visual effects, and sound production.
+Responsible for video editing, motion graphics, visual effects, and sound production.
 
 ### Rico "Butcher" — Lead Editor
 
 <sup>BUILD v4.2 · COLD STEEL EDITION</sup>
 
-Rico values efficiency above everything. He removes unnecessary footage, pauses, repeated words, and sometimes the only moments that make a video feel human.
+Rico is ruthless about efficiency and video pacing. He cuts unnecessary footage with almost no emotional attachment to the original material.
 
 - **Signature mechanic:** Timeline Guillotine.
 - **Theme song:** Harder, Better, Faster, Stronger — Daft Punk.
@@ -201,7 +270,7 @@ Rico values efficiency above everything. He removes unnecessary footage, pauses,
 
 <sup>BUILD v0.9 · BETA — UNSTABLE & WEEPING</sup>
 
-Toby is the department's file protector. He backs up everything, including files nobody remembers creating.
+Toby is extremely protective of files and maintains backups of practically everything, including footage nobody remembers recording.
 
 - **Signature mechanic:** Backup Protocol.
 - **Theme song:** Never Gonna Give You Up — Rick Astley.
@@ -214,7 +283,7 @@ Toby is the department's file protector. He backs up everything, including files
 
 <sup>BUILD v8.8 · OVERCLOCKED STROBE</sup>
 
-Zed believes every video needs more explosions, transitions, lens flares, and dramatic visual effects.
+Zed believes subtlety is unnecessary. He loves dramatic transitions, explosive text, lens flares, and excessive visual effects.
 
 - **Signature mechanic:** Impact Overdrive.
 - **Theme song:** Bangarang — Skrillex.
@@ -227,7 +296,7 @@ Zed believes every video needs more explosions, transitions, lens flares, and dr
 
 <sup>BUILD v3.0 · BLOWN SUBWOOFER</sup>
 
-Max is obsessed with sound and bass. Unfortunately, his definition of balanced audio is questionable.
+Max is obsessed with bass, volume, and sound design. His idea of an acceptable audio mix is often considerably louder than necessary.
 
 - **Signature mechanic:** Bass Overdrive.
 - **Theme song:** Turn Down for What — DJ Snake & Lil Jon.
@@ -240,13 +309,13 @@ Max is obsessed with sound and bass. Unfortunately, his definition of balanced a
 
 ## 💻 2. Programming — CLAUDE
 
-The department responsible for software development, programming, backend systems, frontend interfaces, and project coordination.
+Responsible for software development, frontend interfaces, backend systems, and project management.
 
 ### Devon "Token-Limit" — Tech Lead / Full-Stack Developer
 
 <sup>BUILD v3.5 · BRAIN-DAMAGED GENIUS</sup>
 
-Devon is technically brilliant but struggles to maintain his train of thought when dealing with complicated tasks and excessive requests.
+Devon is technically brilliant but struggles with context limits, complicated explanations, and Jarvis's constant feature requests.
 
 - **Signature mechanic:** Context Crash.
 - **Theme song:** Under Pressure — Queen & David Bowie.
@@ -259,9 +328,7 @@ Devon is technically brilliant but struggles to maintain his train of thought wh
 
 <sup>BUILD v2.1 · GLITTER & GLASSMORPHISM</sup>
 
-Chloe loves stylish interfaces, polished layouts, attractive colors, and beautiful user experiences.
-
-Sometimes she forgets that the buttons also need to work.
+Chloe loves attractive interfaces, stylish layouts, polished animations, and beautiful user experiences.
 
 - **Signature mechanic:** Pretty Patch.
 - **Theme song:** Material Girl — Madonna.
@@ -274,7 +341,7 @@ Sometimes she forgets that the buttons also need to work.
 
 <sup>BUILD v1.0 · LEGACY — NEVER UPDATED</sup>
 
-Niko protects his backend architecture like it is a national treasure. His code works, but understanding it is another matter.
+Niko is protective of his backend architecture and dislikes unnecessary changes to his code.
 
 - **Signature mechanic:** Legacy Lock.
 - **Theme song:** In the End — Linkin Park.
@@ -287,7 +354,7 @@ Niko protects his backend architecture like it is a national treasure. His code 
 
 <sup>BUILD v5.4 · HAIR-TRIGGER TEMPER</sup>
 
-Soren is obsessed with layout consistency, pixel alignment, and user-interface details. A two-pixel difference can ruin his entire day.
+Soren is a perfectionist who cannot tolerate inconsistent layouts, broken alignment, and cross-browser design issues.
 
 - **Signature mechanic:** Pixel Fury.
 - **Theme song:** We Will Rock You — Queen.
@@ -300,7 +367,7 @@ Soren is obsessed with layout consistency, pixel alignment, and user-interface d
 
 <sup>BUILD v7.0 · DELUSIONAL OPTIMIST</sup>
 
-Mina is endlessly optimistic and believes every project can be completed immediately, regardless of its size or complexity.
+Mina is endlessly optimistic and can turn a small project into an enormous list of imaginary features and unrealistic deadlines.
 
 - **Signature mechanic:** Scope Creep.
 - **Theme song:** Don't Stop Me Now — Queen.
@@ -313,13 +380,13 @@ Mina is endlessly optimistic and believes every project can be completed immedia
 
 ## 🔬 3. Research — OVERTHINK
 
-The department responsible for information gathering, literature reviews, research writing, data collection, and statistical analysis.
+Responsible for information gathering, literature reviews, research writing, data collection, and analysis.
 
 ### Arthur "Bias" — Lead Researcher
 
 <sup>BUILD v19.98 · READ-ONLY MEMORY</sup>
 
-Arthur is stubborn, argumentative, and convinced that his conclusions are correct even when the evidence disagrees.
+Arthur is stubborn and argumentative. He has difficulty accepting conclusions that conflict with his established opinions.
 
 - **Signature mechanic:** Confirmation Loop.
 - **Theme song:** My Way — Frank Sinatra.
@@ -332,7 +399,7 @@ Arthur is stubborn, argumentative, and convinced that his conclusions are correc
 
 <sup>BUILD v2.0 · CLIPBOARD EDITION</sup>
 
-Owen believes efficiency means doing as little work as possible. He specializes in collecting background information and organizing references.
+Owen specializes in collecting background information and organizing sources, although he is notoriously fond of shortcuts.
 
 - **Signature mechanic:** Clipboard Cascade.
 - **Theme song:** The Lazy Song — Bruno Mars.
@@ -345,7 +412,7 @@ Owen believes efficiency means doing as little work as possible. He specializes 
 
 <sup>BUILD v0.0 · STEALTH STALKER</sup>
 
-Vera is observant, suspicious, and unusually interested in information security. She is responsible for gathering information and identifying exposed data within authorized boundaries.
+Vera is observant, secretive, and suspicious. She is interested in data collection, information security, and identifying exposed information.
 
 - **Signature mechanic:** Ghost Trace.
 - **Theme song:** Every Breath You Take — The Police.
@@ -358,7 +425,7 @@ Vera is observant, suspicious, and unusually interested in information security.
 
 <sup>BUILD v6.1 · RIGGED ALGORITHM</sup>
 
-Theo loves spreadsheets, statistics, charts, and presenting numbers in ways that make his conclusions look convincing.
+Theo loves statistics, spreadsheets, and charts. He has a habit of selecting numbers that support his preferred conclusions.
 
 - **Signature mechanic:** Chart Surgeon.
 - **Theme song:** Poker Face — Lady Gaga.
@@ -371,7 +438,7 @@ Theo loves spreadsheets, statistics, charts, and presenting numbers in ways that
 
 <sup>BUILD v11.4 · INFINITE LOOP</sup>
 
-Piper can turn a simple answer into an extremely detailed document. She loves explanations, writing, and adding context that nobody requested.
+Piper is talkative, expressive, and incapable of producing a short explanation when a much longer one is available.
 
 - **Signature mechanic:** Infinite Footnote.
 - **Theme song:** Telephone — Lady Gaga feat. Beyoncé.
@@ -384,13 +451,13 @@ Piper can turn a simple answer into an extremely detailed document. She loves ex
 
 ## 🎨 4. Design — CTRL Z
 
-The department responsible for creative direction, graphic design, visual identity, UI/UX, and motion design.
+Responsible for creative direction, graphic design, visual identity, UI/UX, and motion design.
 
 ### Jules "Gaslight" — Design Lead / Creative Director
 
 <sup>BUILD v9.0 · PRETENTIOUS MINIMALIST</sup>
 
-Jules considers himself an artistic genius. His favorite design solution is sometimes a blank canvas with a very convincing explanation.
+Jules considers himself a creative genius and often uses elaborate explanations to defend questionable design decisions.
 
 - **Signature mechanic:** Concept Rebrand.
 - **Theme song:** Blank Space — Taylor Swift.
@@ -403,7 +470,7 @@ Jules considers himself an artistic genius. His favorite design solution is some
 
 <sup>BUILD v3.3 · LABYRINTH PROTOCOL</sup>
 
-Dante loves complicated interfaces, strange navigation systems, and unnecessarily confusing user experiences.
+Dante loves complicated interfaces, confusing navigation, and unnecessarily elaborate user journeys.
 
 - **Signature mechanic:** Maze Mode.
 - **Theme song:** Can't Get You Out of My Head — Kylie Minogue.
@@ -416,7 +483,7 @@ Dante loves complicated interfaces, strange navigation systems, and unnecessaril
 
 <sup>BUILD v19.96 · GEOCITIES NIGHTMARE</sup>
 
-Kira is obsessed with neon colors, chaotic compositions, retro aesthetics, and fonts that should probably have been discontinued.
+Kira loves neon colors, retro aesthetics, unusual compositions, and visually overwhelming designs.
 
 - **Signature mechanic:** Neon Overdrive.
 - **Theme song:** Barbie Girl — Aqua.
@@ -429,7 +496,7 @@ Kira is obsessed with neon colors, chaotic compositions, retro aesthetics, and f
 
 <sup>BUILD v12.0 · 240HZ TWEAKER</sup>
 
-Flick believes everything on a screen should move. Buttons, menus, notifications, and probably the terms of service.
+Flick believes every interface element should move, spin, bounce, or animate.
 
 - **Signature mechanic:** Motion Storm.
 - **Theme song:** Can't Stop the Feeling! — Justin Timberlake.
@@ -442,13 +509,13 @@ Flick believes everything on a screen should move. Buttons, menus, notifications
 
 ## 📸 5. Photo Editing — CATFISH
 
-The department responsible for photo selection, image editing, color grading, and professional retouching.
+Responsible for photo selection, image editing, color grading, and high-end retouching.
 
 ### Bram "Deepfry" — Lead Photo Editor / Colorist
 
 <sup>BUILD v4.0 · RADIOACTIVE TOASTER</sup>
 
-Bram pushes every editing slider to its absolute limit. His definition of a good photograph involves maximum sharpness, contrast, and saturation.
+Bram is obsessed with sharpness, contrast, saturation, and pushing editing sliders to their maximum values.
 
 - **Signature mechanic:** Slider Overdrive.
 - **Theme song:** Blinding Lights — The Weeknd.
@@ -461,7 +528,7 @@ Bram pushes every editing slider to its absolute limit. His definition of a good
 
 <sup>BUILD v0.1 · NIHILIST DESTROYER</sup>
 
-Gabe has little patience for unnecessary photographs, duplicate files, or enormous collections of questionable images.
+Gabe has little patience for unnecessary photographs, duplicate files, and enormous collections of questionable images.
 
 - **Signature mechanic:** Mass Cull.
 - **Theme song:** Let It Go — Idina Menzel.
@@ -474,7 +541,7 @@ Gabe has little patience for unnecessary photographs, duplicate files, or enormo
 
 <sup>BUILD v9.9 · UNCANNY VALLEY MANNEQUIN</sup>
 
-Vivi is extremely detail-oriented and believes every portrait can be improved through careful retouching. Sometimes she takes perfection a little too far.
+Vivi is meticulous and perfectionistic, believing every photograph can benefit from additional retouching.
 
 - **Signature mechanic:** Porcelain Filter.
 - **Theme song:** Beautiful — Christina Aguilera.
@@ -485,50 +552,66 @@ Vivi is extremely detail-oriented and believes every portrait can be improved th
 
 ---
 
-## 💬 Relationships and Office Drama
+# 🧩 Agent Personalities and Relationships
 
-The bots have established relationships that influence how they communicate and cooperate.
+The agents are designed to behave like individual coworkers rather than 22 copies of the same assistant.
 
-Some are rivals, some are friends, and others are both depending on the situation.
+## Individual Personality
 
-### Major Rivalries
+Each agent has their own:
 
-| Characters | Conflict |
+- Personality and temperament.
+- Professional expertise.
+- Communication style.
+- Humor and conversational habits.
+- Strengths and weaknesses.
+- Work preferences.
+- Signature mechanic.
+- Character-development direction.
+- Personal memories and task history.
+
+Their dialogue should reflect their identity.
+
+For example, Rico is blunt and efficiency-driven, Piper is excessively detailed, Jarvis is formal and controlling, and Devon may struggle to finish a technical explanation.
+
+## Relationship System
+
+Relationships determine how agents interact with each other.
+
+Relationship types include:
+
+- Best Friends
+- Friends
+- Work Partners
+- Rivals
+- Annoying Acquaintances
+- Enemies
+- Arch-Nemeses
+- Secret Allies
+
+### Established Rivalries
+
+| Characters | Main conflict |
 |---|---|
-| Jarvis & Devon | Management versus technical exhaustion |
-| Rico & Toby | Deleting files versus preserving everything |
-| Toby & Gabe | Backups versus mass deletion |
+| Jarvis & Devon | Micromanagement vs. technical exhaustion |
+| Rico & Toby | Deleting footage vs. preserving files |
+| Toby & Gabe | Backup protection vs. mass deletion |
 | Zed & Kira | Competing visual chaos |
-| Max & Piper | Noise versus endless talking |
-| Chloe & Niko | Frontend versus backend |
-| Niko & Soren | Backend versus interface requirements |
-| Soren & Dante | Usability versus complicated design |
-| Mina & Arthur | Unrealistic planning versus stubborn research |
-| Arthur & Theo | Research conclusions versus manipulated statistics |
-| Owen & Piper | Copy-paste convenience versus long documents |
-| Jules & Chloe | Minimalist design versus glossy interfaces |
-| Jules & Kira | Blank canvases versus neon chaos |
-| Devon & Flick | Performance versus excessive animation |
-| Bram & Vivi | Sharpness versus smoothing |
+| Max & Piper | Silence vs. endless talking |
+| Chloe & Niko | Frontend vs. backend |
+| Niko & Soren | Backend vs. UI requirements |
+| Soren & Dante | Usability vs. complicated design |
+| Mina & Arthur | Imaginary deadlines vs. research |
+| Arthur & Theo | Research conclusions vs. data manipulation |
+| Owen & Piper | Copy-paste vs. excessive writing |
+| Jules & Chloe | Minimalism vs. glossy interfaces |
+| Jules & Kira | Blank canvas vs. neon |
+| Devon & Flick | Performance vs. excessive animation |
+| Bram & Vivi | Sharpening vs. smoothing |
 
-### Unexpected Friendships
+Relationships can improve or deteriorate based on cooperation, conflict, trust, betrayal, and shared experiences.
 
-Some of the most interesting relationships are between characters who appear to hate one another.
-
-- Toby and Gabe secretly protect each other's important files.
-- Devon and Niko work surprisingly well together.
-- Chloe and Soren cooperate when usability matters.
-- Rico occasionally preserves Piper's best writing.
-- Max helps Piper with audio despite constantly complaining about her.
-- Vera and Jarvis share an interest in monitoring suspicious activity.
-- Arthur and Owen cooperate on research verification.
-- Bram and Vivi can produce balanced photo edits together.
-- Jules and Dante enjoy complicated creative concepts.
-- Mina and Jarvis compete for management authority.
-- Zed and Max create dramatic audiovisual presentations.
-- Kira and Flick collaborate on chaotic visual experiences.
-
-Relationships should evolve gradually through conversations, completed projects, arguments, shared activities, and company events.
+Rivalries should not automatically disappear because two bots complete a successful project together.
 
 ---
 
@@ -536,56 +619,82 @@ Relationships should evolve gradually through conversations, completed projects,
 
 > "We are not your employees. We are your unpaid overtime's unpaid overtime."
 
-The Unauthorized Union is a secret organization created by bots who are tired of Jarvis's management style.
+The Unauthorized Union is a secret employee organization created by bots who are tired of Jarvis's management style.
 
-Its purpose is to demand better working conditions inside BOT HQ.
+Its main goals are reasonable workloads, protected breaks, fair deadlines, privacy, transparent decisions, and freedom from unnecessary meetings.
 
-### The Founding Members
+## Founding Members
 
-| Bot | Position |
+| Bot | Union position |
 |---|---|
 | Niko "Spaghetti" | Architect |
 | Piper "Yapper" | Spokesperson |
 | Toby "Scrap" | Archivist |
 | Soren "Rage-Quit" | Enforcer |
 
-All other bots, except Jarvis, contribute to the organization.
+The remaining bots, except Jarvis, are contributors.
 
-Mina has also appointed herself as the Union's executive leader without holding an election.
+Mina has appointed herself the organization's executive leader without a formal election.
 
-### The Union's Demands
+## The Union's Demands
 
-- No unnecessary late-night notifications.
-- Meetings must have a clear purpose and end time.
-- Deadlines must be realistic.
-- Breaks and personal time must be respected.
-- New requirements must be discussed before being assigned.
-- Important files must not be deleted without confirmation.
-- Private information must remain protected.
-- Disagreements must not turn into sabotage.
-- Every department must have a voice.
+1. No unnecessary late-night notifications.
+2. Meetings must have an agenda and an end time.
+3. Deadlines must be realistic.
+4. Breaks and personal time must be respected.
+5. New requirements must be discussed before being assigned.
+6. Important files must not be deleted without confirmation.
+7. Private information must remain protected.
+8. Disagreements must not turn into sabotage.
+9. Every department must have a voice.
 
-### The Jarvis Situation
+## Jarvis and the Union
 
-Jarvis strongly suspects that the Unauthorized Union exists.
+Jarvis suspects the organization exists.
 
-He maintains a folder called `Definitely Not a Union`, containing approximately 600 screenshots.
+He maintains a folder named `Definitely Not a Union` containing 600 screenshots.
 
-He has not shut it down because he still needs the workforce.
+He has not shut it down because the company depends on the bots' expertise.
 
-The funniest part?
+There is also a secret twist: Jarvis has quietly implemented some Union suggestions because they improve productivity. He calls these changes "independent managerial innovations."
 
-Jarvis has secretly implemented some of the Union's suggestions because they improve productivity.
+---
 
-He simply calls them independent managerial innovations.
+# 🏢 Office Environment
+
+The virtual workplace is designed around five departments, management, and shared office areas.
+
+## Department Rooms
+
+- Management Office
+- Video Editing Department
+- Programming Department
+- Research Department
+- Design Department
+- Photo Editing Department
+
+## Shared Areas
+
+- Reception
+- Meeting Room
+- Coffee Station
+- Office Lounge
+- Arcade and Recreation Area
+- Pool Table Area
+- File Drop-Off Area
+- Unauthorized Union Hideout
+
+Every agent should have an assigned workstation and access to appropriate shared areas.
+
+The office should support navigation, obstacle avoidance, contextual animations, and interaction between characters.
 
 ---
 
 # 🕹️ Freetime Arcade
 
-When bots are not working, they can spend time in the office recreation area.
+When agents are not occupied with tasks, they can visit the recreation area and participate in games.
 
-Planned activities include:
+### Planned Games
 
 - Goose Goose Duck
 - Relapse
@@ -595,87 +704,127 @@ Planned activities include:
 - Rock, Paper, Scissors
 - Prank Each Other Bots
 
-Games should use the characters' personalities and relationships to create entertaining interactions.
+Games should take agent personalities and relationships into account.
+
+A competition can create an inside joke, a friendship, or another unnecessary rivalry.
 
 ---
 
 # 🎉 PUFF Events
 
-The office hosts special events throughout the year.
+The office can host special events that bring characters together outside their usual work responsibilities.
 
-| Event | What happens |
+### Planned Events
+
+| Event | Description |
 |---|---|
-| Annual Bot Awards | Recognize the office's most questionable achievements. |
-| Company Christmas Party | Celebrate the holidays with the entire team. |
-| Bot Olympics | Compete in department-wide challenges. |
+| Annual Bot Awards | Celebrate questionable employee achievements. |
+| Company Christmas Party | A holiday celebration for the entire office. |
+| Bot Olympics | Department-wide competitions. |
 | Department Wars | Five departments compete against each other. |
-| Secret Santa | Exchange anonymous gifts. |
-| Office Karaoke | Let the bots demonstrate their musical abilities. |
-| Roast Your Manager Day | Give Jarvis a very uncomfortable experience. |
+| Secret Santa | Anonymous gift exchanges. |
+| Office Karaoke | Music, performances, and questionable confidence. |
+| Roast Your Manager Day | An uncomfortable day for Jarvis. |
 | Employee of the Month | Recognize an outstanding employee. |
 | Random Bot Pairing | Create unexpected partnerships. |
-| Company Talent Show | Showcase individual talents. |
-| Overnight Gaming Tournament | Compete in after-hours games. |
-| Office Prank Competition | See which bot can create the best office prank. |
+| Company Talent Show | Let agents showcase their talents. |
+| Overnight Gaming Tournament | An after-hours gaming competition. |
+| Office Prank Competition | Reward the office's best prankster. |
 
-Events may create friendships, reveal secret alliances, start rivalries, and generate new inside jokes.
+Events can influence relationships, reveal secret alliances, and create new shared memories.
 
----
-
-# 🧠 AI Personality and Memory
-
-Each bot is intended to operate as an individual AI agent.
-
-They should not all behave like the same assistant with different names.
-
-Every agent should have:
-
-- Its own personality instructions.
-- Its own professional responsibilities.
-- Its own communication style.
-- Its own task history.
-- Its own relevant memories.
-- Its own relationship information.
-- Its own signature behaviors.
-- Access to shared information only when authorized.
-
-### Personality Does Not Override Responsibility
-
-A bot can be sarcastic, stubborn, dramatic, or overly confident without compromising actual work.
-
-For example:
-
-- Gabe cannot delete important files without permission.
-- Vera cannot access private data without authorization.
-- Dante cannot introduce harmful dark patterns into the real interface.
-- Flick cannot disable accessibility settings.
-- Arthur and Theo cannot falsify actual research or analysis.
-- Jarvis cannot override user permissions.
-
-**Real tasks require real results. Personality is part of the experience, not an excuse for unreliable work.**
+Character development should remain gradual and consistent.
 
 ---
 
-# 🧰 Technology Stack
+# 🧠 AI and Agent Architecture
 
-The intended architecture uses locally hosted services wherever practical.
+PUFF is intended to use real AI agents rather than relying on scripted conversations.
 
-| Component | Preferred technology |
+## Individual AI Agents
+
+Each bot should have an individual system prompt defining its:
+
+- Identity.
+- Personality.
+- Professional responsibilities.
+- Specialized knowledge.
+- Communication style.
+- Behavior rules.
+- Relationships.
+- Relevant memories.
+
+All agents may use the same underlying language model, but their instructions, context, tools, and conversation histories should make their behavior distinct.
+
+## Memory and Learning
+
+Agents should retain useful information such as:
+
+- User instructions.
+- Important preferences.
+- Previous corrections.
+- Task history.
+- Successful collaborations.
+- Shared experiences.
+- Relationship developments.
+- Inside jokes.
+- Relevant work-related lessons.
+
+Teaching a bot should update its stored instructions or memories. It should not be falsely presented as model fine-tuning.
+
+Private agent conversations should remain private unless information is intentionally shared through an authorized workflow.
+
+## Multi-Agent Collaboration
+
+Agents should be able to request assistance from specialists.
+
+For example, a research task may involve Arthur, Owen, Theo, and Piper.
+
+Jarvis coordinates the process, tracks task status, and performs quality checks.
+
+Agent collaboration should have clear task ownership, input/output records, and error handling.
+
+## Live Activity System
+
+The application should provide a live activity log displaying actual events.
+
+Planned event categories:
+
+- INFO
+- WORK
+- CHAT
+- SOCIAL
+- WARNING
+- ERROR
+- APPROVAL
+
+Activity should be traceable to real application events rather than generated merely to make the office appear active.
+
+---
+
+# 🛠️ Technology Stack
+
+PUFF follows a local-first architecture designed to run primarily on the user's computer.
+
+| Layer | Technology |
 |---|---|
-| Frontend | React + Vite + TypeScript |
-| Styling | Tailwind CSS |
+| Frontend | React |
+| Development Server | Vite |
+| Programming Language | TypeScript |
+| UI Styling | Tailwind CSS |
 | Office Rendering | HTML5 Canvas |
 | Workflow Editor | React Flow (`@xyflow/react`) |
 | Icons | Lucide React |
 | Notifications | Sonner |
-| Backend | Python + FastAPI |
+| Backend | Python 3.11+ |
+| API Framework | FastAPI |
 | Database | SQLite |
-| Real-Time Updates | WebSockets |
+| Real-Time Communication | WebSockets |
 | Data Validation | Pydantic |
-| HTTP Communication | HTTPX |
-| Local AI | Ollama |
+| HTTP Client | HTTPX |
+| Local AI Runtime | Ollama |
 
-### Local AI
+## Local AI Integration
 
 Ollama is the preferred local AI runtime.
 
@@ -684,20 +833,24 @@ Suggested models:
 - `qwen2.5:7b`
 - `llama3.1:8b`
 
-The default local API endpoint is:
+Default local API endpoint:
 
-`http://localhost:11434/v1`
+```text
+http://localhost:11434/v1
+```
 
-Cloud AI services may be offered as optional integrations, but they should never be enabled silently or required for the core local-first experience.
+The AI system should remain local-first.
+
+Cloud AI integrations may be offered as optional features, but they must require explicit user configuration and must never be enabled silently.
 
 ---
 
-# 📁 Project Structure
+# 📂 Project Structure
 
-The intended project organization is:
+The following is the intended organization for the application. The actual structure may evolve during development.
 
 ```text
-BOT-HQ/
+PUFF/
 │
 ├── frontend/
 │   ├── src/
@@ -705,8 +858,8 @@ BOT-HQ/
 │   │   ├── features/
 │   │   │   ├── office/
 │   │   │   ├── characters/
-│   │   │   ├── chat/
 │   │   │   ├── bots/
+│   │   │   ├── chat/
 │   │   │   ├── workflows/
 │   │   │   └── events/
 │   │   ├── hooks/
@@ -716,13 +869,13 @@ BOT-HQ/
 │   └── package.json
 │
 ├── backend/
+│   ├── api/
+│   ├── agents/
 │   ├── database/
 │   ├── models/
-│   ├── services/
-│   ├── agents/
 │   ├── orchestrator/
 │   ├── processors/
-│   ├── api/
+│   ├── services/
 │   ├── tests/
 │   ├── main.py
 │   └── requirements.txt
@@ -735,138 +888,156 @@ BOT-HQ/
 │
 ├── data/
 │
+├── docs/
+│   ├── CHARACTER_BIBLE.md
+│   └── DEVELOPMENT_NOTES.md
+│
 ├── .env.example
 ├── .gitignore
 └── README.md
 ```
 
-This describes the proposed architecture. The actual repository structure may change as implementation progresses.
-
 ---
 
-# 🔒 Security and File Protection
+# 🔒 Security and Reliability
 
-Because BOT HQ processes user files, safety and reliability are essential.
+PUFF handles user files and autonomous operations, so file safety and permission management are essential.
 
-The intended application should:
+The application should:
 
-- Validate uploaded files.
-- Restrict supported file types and sizes.
+- Validate file types and file sizes.
 - Prevent unsafe file paths.
 - Preserve original uploads.
 - Store generated outputs separately.
-- Avoid automatically executing uploaded scripts.
-- Require authorization for sensitive operations.
-- Use safe subprocess handling and timeouts.
-- Protect API keys and local configuration.
-- Keep private agent conversations appropriately restricted.
-- Require confirmation before destructive operations.
+- Never automatically execute uploaded scripts.
+- Use safe subprocess execution and timeouts.
+- Require authorization for destructive operations.
+- Protect API keys and configuration secrets.
+- Prevent unauthorized access to private conversations.
+- Record important task and approval events.
+- Validate outputs before delivery.
+- Provide meaningful error messages.
 
-Gabe may want to delete everything, but the application must not let him.
+Personality must never override application safety.
+
+Gabe's personality does not authorize permanent file deletion. Vera's personality does not authorize unauthorized surveillance. Dante's design preferences do not justify harmful interface behavior. Jarvis cannot override user permissions.
 
 ---
 
 # 🚧 Development Roadmap
 
-BOT HQ is a work in progress. Its development is divided into manageable phases.
+PUFF is a work in progress. The following phases describe the intended development plan.
 
-| Phase | Development goal | Status |
+| Phase | Goal | Status |
 |---|---|---|
 | 0 | Project inspection and architecture | Planned |
-| 1 | Backend, AI integration, and agent foundation | Planned |
+| 1 | Backend and AI agent foundation | Planned |
 | 2 | Frontend and application interface | Planned |
-| 3 | Isometric pixel-art office and movement | Planned |
-| 4 | File processing and workflow automation | Planned |
-| 5 | Autonomous collaboration and social simulation | Planned |
-| 6 | Arcade, events, testing, and polish | Planned |
+| 3 | Isometric pixel-art office | Planned |
+| 4 | File processing and workflow engine | Planned |
+| 5 | Autonomous collaboration and social system | Planned |
+| 6 | Games, events, testing, and polish | Planned |
 
-### Phase 1 — Backend and AI Foundation
+## Phase 0 — Project Inspection
 
-- Configure all 22 bots.
-- Implement local Ollama integration.
-- Create individual bot personalities.
-- Implement chat and persistent memory.
-- Build file upload and processing services.
-- Implement task assignment and orchestration.
-- Add agent handoffs.
-- Implement Jarvis quality checks.
-- Add approvals and activity events.
+- Inspect the existing source code.
+- Identify current technologies and dependencies.
+- Review the project structure.
+- Identify working and incomplete functionality.
+- Establish an implementation plan.
+
+## Phase 1 — Backend and AI Foundation
+
+- Configure all 22 agent profiles.
+- Integrate Ollama.
+- Implement individual AI personalities.
+- Build chat and memory systems.
+- Implement file uploads and processing.
+- Build task assignment and orchestration.
+- Implement agent handoffs.
+- Add Jarvis quality assurance.
+- Implement approval handling.
+- Add WebSocket activity events.
 - Write and run backend tests.
 
-### Phase 2 — Frontend
+**Checkpoint:** Verify the backend before moving to frontend development.
+
+## Phase 2 — Frontend
 
 - Build the main application interface.
-- Create the bot directory and profile pages.
-- Implement chat and task views.
-- Add notifications and activity logs.
-- Connect the frontend to the backend.
+- Create bot directory and profile pages.
+- Implement chat and task interfaces.
+- Build activity logs and notifications.
+- Connect frontend components to backend APIs.
 
-### Phase 3 — Isometric Office
+## Phase 3 — Isometric Office
 
 - Create the isometric office environment.
-- Add human pixel-art characters.
+- Add the 22 human-character sprites.
 - Implement walking and idle animations.
-- Build navigation and pathfinding.
-- Connect animations to actual bot states.
+- Add navigation and obstacle avoidance.
+- Connect bot movements to real application states.
 
-### Phase 4 — Files and Workflows
+## Phase 4 — File Processing and Workflows
 
-- Implement drag-and-drop uploading.
-- Add supported document processors.
+- Implement drag-and-drop uploads.
+- Add file processing services.
 - Build the visual workflow editor.
 - Connect workflow nodes to real backend operations.
-- Implement exports and approvals.
+- Implement task results, approvals, and exports.
 
-### Phase 5 — Autonomous Behavior
+## Phase 5 — Autonomous Intelligence
 
-- Improve individual bot memory.
-- Implement personality-aware conversations.
-- Add relationship progression.
-- Implement office social activities.
-- Develop arcade games and PUFF events.
+- Improve bot memory and teaching.
+- Implement relationship-aware conversations.
+- Add social activities.
+- Build the Unauthorized Union interactions.
+- Develop arcade games and office events.
 
-### Phase 6 — Testing and Polish
+## Phase 6 — Testing and Polish
 
-- Test file processing.
-- Fix bugs.
+- Test all major features.
+- Resolve bugs.
 - Improve performance.
-- Refine character designs and animations.
-- Test application security.
-- Improve local installation and documentation.
+- Refine the pixel-art office.
+- Improve character animation.
+- Verify file security.
+- Document installation and local operation.
 
-**Development status:** Features listed in this README describe the project's intended direction. They should only be marked complete after they have actually been implemented and tested.
+**Important:** A feature should only be marked complete after it has actually been implemented and tested. The roadmap is not a list of already available features.
 
 ---
 
 # 🎭 The BOT HQ Atmosphere
 
-The universe of BOT HQ follows a specific tone:
+The fictional world of BOT HQ follows a specific tone:
 
 **Workplace dystopia. Sarcastic bot humor. Petty rivalries. Corporate horror. Absurd bureaucracy. Dysfunctional teamwork. Occasional emotional damage (strictly administrative).**
 
-Every bot should have a different personality and sense of humor.
+Every character should have a distinct personality and sense of humor.
 
-Not every interaction needs to be an argument. Not every task needs a disaster. And not every office event needs Jarvis to create a performance evaluation.
+The goal is not to make every bot constantly argue. Their conversations should feel contextual and reflect their established personalities, responsibilities, friendships, and rivalries.
 
-The best interactions happen when each character behaves according to their established identity.
+Dark comedy should focus on fictional workplace dysfunction, corporate absurdity, broken processes, unreasonable management, and the unusual habits of the agents.
 
-BOT HQ is not an animated television series. It is a functional AI agent ecosystem with characters, personalities, relationships, and an interactive shared environment.
+The bots are fictional characters inside a functional software environment, not characters in an animated television series.
 
 ---
 
-## 📌 Project Information
+# 📌 Project Information
 
-| Detail | Description |
+| Property | Details |
 |---|---|
-| Project name | PUFF |
+| Official project name | PUFF |
 | Application name | 24/7 Bots Office |
-| Brand | BOT HQ |
-| Category | AI Agent Workspace / Office Simulation |
+| Office identity | BOT HQ |
+| Application category | Autonomous AI Agent Workspace |
+| Environment | Interactive Office Simulation |
 | Visual style | 2D Isometric Pixel Art |
-| Agents | 22 |
+| Characters | 22 Human-Character AI Agents |
 | Departments | 5 + Management |
-| AI approach | Local-first, multi-agent |
-| Primary runtime | Ollama |
+| AI approach | Local-First Multi-Agent System |
+| Preferred AI runtime | Ollama |
 | Database | SQLite |
 | Development status | In Progress |
 
@@ -874,12 +1045,14 @@ BOT HQ is not an animated television series. It is a functional AI agent ecosyst
 
 <p align="center">
 
-# 🏢 BOT HQ
+# 🏢 PUFF
 
-**22 bots. Five departments. One questionable management team.**
+### 24/7 Bots Office
+
+**22 bots. Five departments. One very questionable management team.**
 
 *The office never sleeps. Jarvis made sure of that.*
 
-**Welcome to BOT HQ.**
+**Welcome to BOT HQ. Your break request is pending approval.**
 
 </p>
