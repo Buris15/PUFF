@@ -21,9 +21,22 @@ Upload files, assign tasks, watch agents work, coordinate multi-agent workflows,
 
 ---
 
+# 🌐 Official Agent Profile Website
+
+The public PUFF employee directory is now live:
+
+## [✨ Meet all 22 PUFF agents — puffagents.vercel.app](https://puffagents.vercel.app/)
+
+Visit the official website to explore the employees, their departments, personalities, skills, relationships, and theme songs. It is the public-facing home for learning about the characters and the PUFF agency.
+
+**Note:** The profile website is a public character directory. It is separate from the planned local-first AI workspace and does not, by itself, mean the autonomous agent backend or file-processing system is live.
+
+---
+
 ## 📖 Table of Contents
 
 - [Project Overview](#-project-overview)
+- [Official Agent Profile Website](#-official-agent-profile-website)
 - [Visual Direction](#-visual-direction)
 - [How PUFF Works](#-how-puff-works)
 - [The 22 AI Agents](#-the-22-ai-agents)
@@ -1031,6 +1044,7 @@ The bots are fictional characters inside a functional software environment, not 
 | Official project name | PUFF |
 | Application name | 24/7 Bots Office |
 | Office identity | BOT HQ |
+| Official agent profile website | [puffagents.vercel.app](https://puffagents.vercel.app/) |
 | Application category | Autonomous AI Agent Workspace |
 | Environment | Interactive Office Simulation |
 | Visual style | 2D Isometric Pixel Art |
