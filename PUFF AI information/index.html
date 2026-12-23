@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#315b48">
+  <meta name="description" content="Meet PUFF, a friendly cloud mascot and 22 AI helpers in a colorful Minecraft-inspired agency. Explore employee profiles, departments, and theme songs.">
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/puff-mascot/favicon.png">
+  <link rel="apple-touch-icon" href="assets/puff-mascot/favicon.png">
+  <title>PUFF AI Agency — 24/7 Bots Office</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito:wght@400;500;600;700;800;900&family=Pixelify+Sans:wght@500;600;700&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="playful-world.css">
+  <link rel="stylesheet" href="world-explorer.css">
+  <link rel="stylesheet" href="puff-mascot.css">
+  <script src="expanded-data.js" defer></script>
+  <script src="relationship-data.js" defer></script>
+  <script src="client-interactions.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="opening.js" defer></script>
+  <script src="agency-extras.js" defer></script>
+  <script src="playful-world.js" defer></script>
+  <script src="world-explorer.js" defer></script>
+  <script src="puff-mascot.js" defer></script>
+</head>
+<body class="opening-active">
+  <section class="agency-opening" id="agencyOpening" aria-label="PUFF AI Agency opening screen">
+    <div class="opening-sky" aria-hidden="true">
+      <div class="opening-sun"></div>
+      <div class="opening-stars"></div>
+      <div class="opening-cloud cloud-a"><i></i><b></b><em></em></div>
+      <div class="opening-cloud cloud-b"><i></i><b></b><em></em></div>
+      <div class="opening-mountain mountain-back"></div>
+      <div class="opening-mountain mountain-front"></div>
+      <div class="opening-ground-grid"></div>
+    </div>
+
+    <div class="opening-topline">
+      <a class="opening-brand" href="#" aria-label="PUFF AI Agency">
+        <img class="opening-brand-mascot" src="assets/puff-angles/puff-front.png" alt="" width="58" height="58" fetchpriority="high">
+        <span><strong>PUFF</strong><small>24/7 BOTS OFFICE</small></span>
+      </a>
+      <div class="opening-top-meta"><span class="opening-online-dot"></span> A HAPPY LITTLE WORKPLACE</div>
+      <button class="opening-skip" id="skipOpening" type="button">SKIP INTRO <span>↗</span></button>
+    </div>
+
+    <div class="opening-main">
+      <div class="opening-copy">
+        <p class="opening-kicker"><span></span> HELLO, FRIEND! WELCOME TO PUFF</p>
+        <h1>PUFF<span>AI AGENCY</span></h1>
+        <p class="opening-description">Meet 22 AI helpers! Each one is good at something different. Together, they help turn your ideas and files into finished work. Jarvis keeps everyone organized. He also really likes meetings.</p>
+        <div class="opening-tags">
+          <span>22 FRIENDLY HELPERS</span><span>5 TEAMS</span><span>HERE TO HELP</span>
+        </div>
+        <div class="opening-actions">
+          <button class="opening-enter" id="enterAgency" type="button">
+            <span class="enter-icon">▶</span><span>LET’S GO!</span><b>↗</b>
+          </button>
+          <span class="opening-hint">PRESS THE BUTTON TO COME INSIDE</span>
+        </div>
+        <div class="opening-footnote">Jarvis says everyone is welcome. He has prepared a welcome meeting.</div>
+      </div>
+
+      <div class="opening-world" aria-hidden="true">
+        <div class="world-label world-label-left">PUFF GARDEN</div>
+        <div class="opening-mascot-wrap">
+          <img class="opening-cloud-mascot" src="assets/puff-angles/puff-front.png" alt="" width="170" height="170" fetchpriority="high">
+          <span class="opening-mascot-bubble">Hi! I'm Puff ☁️</span>
+        </div>
+        <div class="world-cloud-shadow"></div>
+        <div class="world-agency-building">
+          <div class="building-roof"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="building-sign"><b>PUFF</b><small>AI AGENCY</small></div>
+          <div class="building-wall">
+            <div class="building-window window-one"><i></i><i></i><i></i><i></i></div>
+            <div class="building-window window-two"><i></i><i></i><i></i><i></i></div>
+            <div class="agency-portal"><span class="portal-inner"></span><span class="portal-light"></span></div>
+            <div class="building-lamp lamp-one"></div><div class="building-lamp lamp-two"></div>
+          </div>
+          <div class="building-base"></div>
+        </div>
+        <div class="world-grass world-grass-back"></div>
+        <div class="world-path"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="voxel-cube cube-dirt cube-one"><i class="cube-top"></i><i class="cube-left"></i><i class="cube-right"></i></div>
+        <div class="voxel-cube cube-grass cube-two"><i class="cube-top"></i><i class="cube-left"></i><i class="cube-right"></i></div>
+        <div class="voxel-cube cube-stone cube-three"><i class="cube-top"></i><i class="cube-left"></i><i class="cube-right"></i></div>
+        <div class="voxel-cube cube-grass cube-four"><i class="cube-top"></i><i class="cube-left"></i><i class="cube-right"></i></div>
+        <div class="voxel-tree tree-one"><span class="tree-leaves"></span><span class="tree-trunk"></span></div>
+        <div class="voxel-tree tree-two"><span class="tree-leaves"></span><span class="tree-trunk"></span></div>
+        <div class="voxel-person person-one"><i class="person-head"></i><i class="person-body"></i><i class="person-arm"></i><i class="person-leg"></i></div>
+        <div class="voxel-person person-two"><i class="person-head"></i><i class="person-body"></i><i class="person-arm"></i><i class="person-leg"></i></div>
+        <div class="world-label world-label-right">A NICE PLACE TO WORK</div>
+        <div class="world-shadow"></div>
+      </div>
+    </div>
+
+    <div class="opening-bottomline">
+      <span>A LITTLE TEAM WITH BIG IDEAS.</span>
+      <span><i class="opening-mini-led"></i> MADE WITH CARE</span>
+      <span>EST. VERSION 666.0</span>
+    </div>
+    <div class="opening-block-burst" id="openingBlockBurst" aria-hidden="true"></div>
+  </section>
+
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <div class="app-shell" id="top">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="PUFF home">
+        <img class="brand-mascot" src="assets/puff-angles/puff-front.png" alt="" width="48" height="48">
+        <span class="brand-copy"><strong>PUFF</strong><small>OUR LITTLE TEAM</small></span>
+      </a>
+      <div class="topbar-meta"><span>22 helpers</span><span class="topbar-divider"></span><span>5 teams</span><button class="topbar-replay" id="replayOpening" type="button" title="Replay the PUFF opening">↗ INTRO</button></div>
+    </header>
+
+    <nav class="agency-nav" aria-label="Main menu">
+      <a href="#top">⌂ Home</a>
+      <a href="#teamSystem">♡ How it works</a>
+      <a href="#directoryTitle">☺ Meet the team</a>
+      <a href="#musicRoomTitle">♫ Team songs</a>
+    </nav>
+
+    <main>
+      <section class="intro-section" aria-labelledby="pageTitle">
+        <div class="intro-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> OUR LITTLE TEAM</p>
+          <h1 id="pageTitle">Meet our <em>helpers!</em></h1>
+          <p class="intro-text">PUFF has 22 AI helpers. They each have a special job, and they work together to help you make things, fix things, and solve problems. Pick a helper to say hello!</p>
+          <div class="intro-tags">
+            <span>22 HELPERS</span>
+            <span>5 TEAMS</span>
+            <span>ONE BIG TEAM</span>
+          </div>
+          <div class="hero-actions">
+            <a class="hero-link" href="#directoryTitle"><span>↓</span> Meet everyone</a>
+            <button class="hero-random" type="button" data-action="random"><span aria-hidden="true">✳</span> Pick a surprise helper</button>
+          </div>
+        </div>
+        <div class="intro-side">
+          <div class="intro-stats" aria-label="Directory statistics">
+            <div class="stat-card"><strong data-count="22">22</strong><span>PEOPLE</span></div>
+            <div class="stat-card"><strong data-count="5">05</strong><span>DEPARTMENTS</span></div>
+            <div class="stat-card"><strong data-count="1">01</strong><span>MANAGER</span></div>
+          </div>
+          <div class="office-note">
+            <img class="note-mascot" src="assets/puff-mascot/happy.webp" alt="PUFF cloud mascot" width="60" height="60" loading="lazy">
+            <div><small>A LITTLE NOTE FROM PUFF</small><p>“Hi! I'm Puff. I'll help you explore our little team. Everyone is friendly. Mostly.”</p><b>Jarvis made a schedule. He calls it a welcome party.</b></div>
+          </div>
+          <div class="side-stamp" aria-hidden="true"><span>BOT HQ</span><strong>EST.<br>666</strong></div>
+        </div>
+      </section>
+
+
+      <section class="team-system-section" id="teamSystem" aria-labelledby="teamSystemTitle">
+        <div class="section-heading team-system-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> HOW OUR TEAM HELPS</p>
+            <h2 id="teamSystemTitle">Four easy steps. <em>One happy team.</em></h2>
+          </div>
+          <p class="section-aside">You tell us what you need. We find the right helpers, do the work, check it, and give it back to you.</p>
+        </div>
+
+        <div class="team-mission-card">
+          <div class="mission-mark" aria-hidden="true">PUFF<span>↗</span></div>
+          <div class="mission-copy">
+            <span class="mission-kicker">WHAT PUFF DOES</span>
+            <h3>We help turn your ideas into finished work!</h3>
+            <p>Jarvis helps choose the right team. The specialists do their jobs, help one another, and check their work before sharing it with you.</p>
+          </div>
+          <div class="mission-stat"><strong>22</strong><span>PEOPLE<br>ONE TEAM</span></div>
+        </div>
+
+        <div class="pipeline-shell">
+          <div class="pipeline-topline"><span>HOW IT WORKS</span><span><i class="status-dot"></i> EASY AS 1, 2, 3, 4</span></div>
+          <div class="pipeline-steps simple-pipeline-steps" id="pipelineSteps" role="group" aria-label="Four simple steps">
+            <button class="pipeline-step is-active" type="button" data-pipeline-step="0" aria-pressed="true"><span class="pipeline-number">1</span><span class="pipeline-icon">💬</span><strong>You ask</strong><small>TELL US</small></button>
+            <span class="pipeline-connector" aria-hidden="true"></span>
+            <button class="pipeline-step" type="button" data-pipeline-step="1" aria-pressed="false"><span class="pipeline-number">2</span><span class="pipeline-icon">🧭</span><strong>Jarvis plans</strong><small>MAKE A PLAN</small></button>
+            <span class="pipeline-connector" aria-hidden="true"></span>
+            <button class="pipeline-step" type="button" data-pipeline-step="2" aria-pressed="false"><span class="pipeline-number">3</span><span class="pipeline-icon">🧰</span><strong>Team works</strong><small>MAKE IT</small></button>
+            <span class="pipeline-connector" aria-hidden="true"></span>
+            <button class="pipeline-step" type="button" data-pipeline-step="3" aria-pressed="false"><span class="pipeline-number">4</span><span class="pipeline-icon">🎁</span><strong>We share it</strong><small>ALL DONE!</small></button>
+          </div>
+          <div class="pipeline-detail" id="pipelineDetail" aria-live="polite">
+            <div class="pipeline-detail-number">1</div>
+            <div><span class="pipeline-detail-kicker">STEP 1 / YOU ASK</span><h3>Tell us what you need.</h3><p>Write a message or give the team a file. The clearer your request, the easier it is for everyone to help.</p></div>
+          </div>
+        </div>
+
+        <div class="department-system-heading"><div><p class="eyebrow">OUR TEAMS</p><h3>Six small teams, all here to help.</h3></div><span class="department-hint">PICK A TEAM</span></div>
+        <div class="department-roles" id="departmentRoles">
+          <button class="department-role role-management" type="button" data-filter-dept="management"><span class="department-role-symbol">♛</span><span class="department-role-copy"><strong>Management</strong><small>1 helper · Keeps things organized</small><em>Jarvis</em></span><span class="department-role-arrow">↗</span></button>
+          <button class="department-role role-video" type="button" data-filter-dept="video"><span class="department-role-symbol">▣</span><span class="department-role-copy"><strong>Video Editing</strong><small>4 helpers · Make and edit videos</small><em>Whiplash</em></span><span class="department-role-arrow">↗</span></button>
+          <button class="department-role role-programming" type="button" data-filter-dept="programming"><span class="department-role-symbol">&lt;/&gt;</span><span class="department-role-copy"><strong>Programming</strong><small>5 helpers · Build apps and fix code</small><em>Claude</em></span><span class="department-role-arrow">↗</span></button>
+          <button class="department-role role-research" type="button" data-filter-dept="research"><span class="department-role-symbol">⌕</span><span class="department-role-copy"><strong>Research</strong><small>5 helpers · Find facts and write</small><em>Overthink</em></span><span class="department-role-arrow">↗</span></button>
+          <button class="department-role role-design" type="button" data-filter-dept="design"><span class="department-role-symbol">✳</span><span class="department-role-copy"><strong>Design</strong><small>4 helpers · Make things look nice</small><em>Ctrl Z</em></span><span class="department-role-arrow">↗</span></button>
+          <button class="department-role role-photo" type="button" data-filter-dept="photo"><span class="department-role-symbol">◇</span><span class="department-role-copy"><strong>Photo Editing</strong><small>3 helpers · Make photos look great</small><em>Catfish</em></span><span class="department-role-arrow">↗</span></button>
+        </div>
+        <p class="team-system-footnote">Each team has a special job. They can also work together when a job needs more than one skill.</p>
+      </section>
+
+      <section class="extra-section department-hq-section" id="departmentHQ" aria-labelledby="departmentHQTitle" hidden>
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> EXPLORE THE AGENCY</p><h2 id="departmentHQTitle">Department <em>headquarters.</em></h2></div>
+          <p class="section-aside">Six places, five specialist teams, and one manager's office with suspiciously good camera coverage.</p>
+        </div>
+        <div class="extra-intro-strip"><span class="extra-intro-icon">▦</span><p>Choose a building to see what that team does and who works there. Select an employee to open their profile.</p><span class="extra-count">06 BUILDINGS</span></div>
+        <div class="department-hq-grid" id="departmentHQGrid" aria-label="Department buildings"></div>
+        <div class="department-hq-detail" id="departmentHQDetail" aria-live="polite"><span class="detail-kicker">AGENCY DIRECTORY</span><h3>Pick a building to explore.</h3><p>Every department has a specialty. Jarvis has a calendar. Nobody knows which is more dangerous.</p></div>
+      </section>
+
+      <section class="extra-section mission-section" id="missionControl" aria-labelledby="missionTitle" hidden>
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> WORK ORDER BOARD</p><h2 id="missionTitle">Mission <em>control.</em></h2></div>
+          <p class="section-aside">A simple view of the kind of work the agency is designed to handle. The sample missions are demonstrations, not live jobs.</p>
+        </div>
+        <div class="mission-board-top"><div><span class="mission-led"></span><strong>AGENCY WORK ORDERS</strong><small>DEMO BOARD · NOT CONNECTED TO LIVE AGENTS</small></div><a class="block-button" href="#requestTerminal">＋ Create a request</a></div>
+        <div class="mission-filters" id="missionFilters" role="group" aria-label="Filter missions">
+          <button class="mission-filter is-active" type="button" data-mission-filter="all" aria-pressed="true">All</button>
+          <button class="mission-filter" type="button" data-mission-filter="queued" aria-pressed="false">Queued</button>
+          <button class="mission-filter" type="button" data-mission-filter="working" aria-pressed="false">In progress</button>
+          <button class="mission-filter" type="button" data-mission-filter="review" aria-pressed="false">Review</button>
+          <button class="mission-filter" type="button" data-mission-filter="done" aria-pressed="false">Completed</button>
+          <button class="mission-filter" type="button" data-mission-filter="local" aria-pressed="false">My requests</button>
+        </div>
+        <div class="mission-grid" id="missionGrid" aria-live="polite"></div>
+        <p class="extra-disclaimer">Sample missions illustrate possible department workflows. Requests saved through this demo stay in this browser and are not processed by AI agents.</p>
+      </section>
+
+      <section class="company-board-section" id="companyBoard" aria-labelledby="boardTitle" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> PUBLIC NOTICE WALL</p>
+            <h2 id="boardTitle">Company <em>bulletin board.</em></h2>
+          </div>
+          <p class="section-aside">Announcements, questionable policies, and incidents the printer refuses to discuss.</p>
+        </div>
+        <div class="board-frame">
+          <div class="board-wood-top"><span>PUFF INTERNAL NOTICES</span><span class="board-stamp">READ AT YOUR OWN RISK</span></div>
+          <div class="board-toolbar">
+            <div class="board-tabs" id="boardTabs" role="group" aria-label="Filter office notices">
+              <button class="board-tab is-active" type="button" data-board-filter="all" aria-pressed="true">All notices</button>
+              <button class="board-tab" type="button" data-board-filter="hr" aria-pressed="false">HR</button>
+              <button class="board-tab" type="button" data-board-filter="incident" aria-pressed="false">Incidents</button>
+              <button class="board-tab" type="button" data-board-filter="department" aria-pressed="false">Departments</button>
+            </div>
+            <button class="block-button board-shuffle" type="button" data-action="shuffle-notices">↻ Shuffle notices</button>
+          </div>
+          <div class="notice-grid" id="noticeGrid" aria-live="polite"></div>
+          <div class="board-bottom">
+            <span><i class="board-pin-dot"></i> FICTIONAL OFFICE BULLETINS · CHARACTER LORE</span>
+            <span id="noticeCount">00 NOTICES</span>
+            <button class="loose-stone" id="looseStone" type="button" aria-label="Inspect the loose stone block" title="A slightly loose stone block. Probably nothing."><span>▧</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="directory-section" aria-labelledby="directoryTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SAY HELLO</p>
+            <h2 id="directoryTitle">Meet the 22 helpers</h2>
+          </div>
+          <p class="section-aside">Click a helper to learn what they do and see their favorite theme song.</p>
+        </div>
+
+        <div class="toolbar">
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Find a helper..." autocomplete="off" aria-label="Search agents">
+            <kbd>/</kbd>
+            <button class="clear-search" id="clearSearch" type="button" aria-label="Clear search" hidden>×</button>
+          </label>
+          <div class="toolbar-actions">
+            <button class="utility-button" id="favoritesToggle" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> Favorites <b id="favoriteCount">00</b></button>
+            <label class="sort-control"><span>SORT BY</span>
+              <select id="sortSelect" aria-label="Sort agents">
+                <option value="default">Department</option>
+                <option value="az">Name A–Z</option>
+                <option value="za">Name Z–A</option>
+                <option value="favorites">Favorites first</option>
+              </select>
+            </label>
+          </div>
+          <div class="result-count" id="resultCount" aria-live="polite">22 RECORDS</div>
+        </div>
+
+        <nav class="filter-bar" id="filterBar" aria-label="Filter by department">
+          <button class="filter-chip is-active" data-filter="all" type="button">Everyone <span>22</span></button>
+          <button class="filter-chip" data-filter="management" type="button">Management <span>1</span></button>
+          <button class="filter-chip" data-filter="video" type="button">Video editing <span>4</span></button>
+          <button class="filter-chip" data-filter="programming" type="button">Programming <span>5</span></button>
+          <button class="filter-chip" data-filter="research" type="button">Research <span>5</span></button>
+          <button class="filter-chip" data-filter="design" type="button">Design <span>4</span></button>
+          <button class="filter-chip" data-filter="photo" type="button">Photo editing <span>3</span></button>
+        </nav>
+
+        <div class="directory-overview-strip">
+          <div><span class="overview-symbol">▥</span><span><strong>MEET EVERYONE</strong><small>Every helper has a special job and a fun personality.</small></span></div>
+          <span class="overview-hint">CLICK TO LEARN MORE</span>
+        </div>
+        <div class="directory-layout">
+          <div class="directory-main">
+            <div class="grid-heading"><span>OUR PUFF FRIENDS</span><span id="gridHint">PICK A CARD TO SAY HELLO</span></div>
+            <div class="agent-grid" id="agentGrid" aria-label="AI agent profiles"></div>
+            <div class="directory-bottom"><span class="tiny-led"></span><span>YOU MET EVERYONE!</span><span class="directory-bottom-right">22 TEAM MEMBERS</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="inventory-section" id="employeeInventory" aria-labelledby="inventoryTitle" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> STAFF LOADOUTS</p>
+            <h2 id="inventoryTitle">What they <em>bring to work.</em></h2>
+          </div>
+          <p class="section-aside">Every employee has a specialty, a set of tools, and at least one coworker who should not be allowed near the same keyboard.</p>
+        </div>
+        <div class="inventory-intro">
+          <div class="inventory-intro-icon" aria-hidden="true">▦</div>
+          <div><strong>EMPLOYEE INVENTORY</strong><p>Select a tool slot to inspect what that person is good at. These are professional skills and task responsibilities—not Minecraft items or real software integrations.</p></div>
+          <div class="inventory-count"><strong id="inventoryCount">22</strong><span>LOADOUTS</span></div>
+        </div>
+        <div class="inventory-controls">
+          <label class="inventory-search"><span aria-hidden="true">⌕</span><input id="inventorySearch" type="search" placeholder="Find a person or skill..." aria-label="Search employee skills"></label>
+          <label class="inventory-department"><span>DEPARTMENT</span><select id="inventoryFilter" aria-label="Filter inventory by department">
+            <option value="all">All departments</option><option value="management">Management</option><option value="video">Video Editing</option><option value="programming">Programming</option><option value="research">Research</option><option value="design">Design</option><option value="photo">Photo Editing</option>
+          </select></label>
+        </div>
+        <div class="inventory-workbench">
+          <div class="inventory-grid" id="inventoryGrid" aria-label="Employee skill inventories"></div>
+          <aside class="inventory-inspector" id="inventoryInspector" aria-live="polite">
+            <div class="inspector-heading"><span>SELECTED LOADOUT</span><b>ITEM INSPECTOR</b></div>
+            <div class="inspector-empty"><span class="inspector-cube">▣</span><strong>Choose an employee's tool slot.</strong><p>The details will appear here. No crafting table required.</p></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="extra-section relationship-section" id="relationshipMap" aria-labelledby="relationshipTitle" hidden>
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> OFFICE CONNECTIONS</p><h2 id="relationshipTitle">Who gets along <em>with whom?</em></h2></div>
+          <p class="section-aside">Friendships, work partnerships, grudges, and secret teamwork. Corporate wellness has declined to comment.</p>
+        </div>
+        <div class="relationship-map-toolbar"><label for="relationshipAgentSelect">CHOOSE AN EMPLOYEE</label><select id="relationshipAgentSelect" aria-label="Choose an employee to view relationships"><option value="all">Show established connections</option></select><span class="relationship-map-note">HANDBOOK BASELINES · NOT LIVE SCORES</span></div>
+        <div class="relationship-overview" id="relationshipOverview"></div>
+        <div class="relationship-map-grid" id="relationshipMapGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="extra-section events-section" id="eventsCalendar" aria-labelledby="eventsTitle" hidden>
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> EMPLOYEE SOCIAL LIFE</p><h2 id="eventsTitle">Company <em>events.</em></h2></div>
+          <p class="section-aside">A calendar of office traditions. Dates are intentionally not invented; Jarvis is still negotiating with time itself.</p>
+        </div>
+        <div class="events-banner"><span class="events-banner-icon">✳</span><div><strong>THE COMPANY SOCIAL CALENDAR</strong><p>Choose an event to save it to your personal list. This is a local planning feature, not a scheduled live event.</p></div><span class="events-saved-count"><b id="savedEventCount">00</b><small>SAVED</small></span></div>
+        <div class="events-grid" id="eventsGrid"></div>
+        <div class="saved-events-panel" id="savedEventsPanel" aria-live="polite"><strong>YOUR SAVED EVENTS</strong><span>No events saved yet. The office is waiting for someone to organize it.</span></div>
+      </section>
+
+      <section class="extra-section arcade-section" id="arcadeRoom" aria-labelledby="arcadeTitle" hidden>
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> BREAK TIME · MANAGEMENT IS NOT INVITED</p><h2 id="arcadeTitle">Freetime <em>arcade.</em></h2></div>
+          <p class="section-aside">Tiny games for employees who have temporarily escaped their task queues.</p>
+        </div>
+        <div class="arcade-game-tabs" id="arcadeGameTabs" role="group" aria-label="Choose an arcade game">
+          <button class="arcade-tab is-active" type="button" data-game="rps" aria-pressed="true">✊ Rock Paper Scissors</button>
+          <button class="arcade-tab" type="button" data-game="hide" aria-pressed="false">▣ Hide and Seek</button>
+          <button class="arcade-tab" type="button" data-game="telephone" aria-pressed="false">☎ Telephone</button>
+        </div>
+        <div class="arcade-machine" id="arcadeMachine" aria-live="polite"></div>
+        <p class="extra-disclaimer">These are small browser mini-games. No multiplayer service or live AI agent is connected.</p>
+      </section>
+
+      <section class="extra-section achievements-section" id="achievementWall" aria-labelledby="achievementTitle" hidden>
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> EMPLOYEE RECOGNITION PROGRAM</p><h2 id="achievementTitle">The wall of <em>questionable fame.</em></h2></div>
+          <p class="section-aside">Twenty-two awards for twenty-two employees. Nominations are saved in this browser. HR has no authority here, allegedly.</p>
+        </div>
+        <div class="awards-summary"><span class="award-trophy">★</span><div><strong>PUFF EMPLOYEE AWARDS</strong><p>Nominate your favorite employee for their most suspiciously specific achievement.</p></div><span class="award-vote-total"><b id="awardVoteTotal">00</b><small>NOMINATIONS</small></span></div>
+        <div class="awards-grid" id="awardsGrid"></div>
+      </section>
+
+      <section class="extra-section request-section" id="requestTerminal" aria-labelledby="requestTitle" hidden>
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> OUTSIDE CLIENT ACCESS</p><h2 id="requestTitle">Client request <em>terminal.</em></h2></div>
+          <p class="section-aside">Tell the agency what you need. This demo saves your request locally so you can see how the intake form works.</p>
+        </div>
+        <div class="request-terminal-layout">
+          <form class="request-form" id="clientRequestForm">
+            <div class="request-terminal-head"><span>PUFF / INTAKE FORM</span><span>FORM 001-A</span></div>
+            <label>WHAT DO YOU NEED?<input id="requestName" name="title" maxlength="80" required placeholder="e.g. Edit a short product video"></label>
+            <label>WHICH TEAM SHOULD HANDLE IT?<select id="requestDepartment" name="department"><option value="auto">Let PUFF recommend a team</option><option value="video">Video Editing · Whiplash</option><option value="programming">Programming · Claude</option><option value="research">Research · Overthink</option><option value="design">Design · Ctrl Z</option><option value="photo">Photo Editing · Catfish</option></select></label>
+            <label>DESCRIBE THE REQUEST<textarea id="requestDetails" name="details" rows="4" maxlength="900" required placeholder="Describe the result you want, any important requirements, and what files you have."></textarea></label>
+            <div class="request-form-bottom"><label>PRIORITY<select id="requestPriority" name="priority"><option value="normal">Normal</option><option value="high">High</option><option value="low">Low</option></select></label><button class="block-button request-submit" type="submit">Save request locally ↗</button></div>
+            <p class="request-privacy-note">Demo only: this form does not upload files, contact a server, or start AI processing. Your request is saved in this browser.</p>
+          </form>
+          <aside class="request-terminal-side"><span class="terminal-pixel-icon">▣</span><span class="terminal-label">BEFORE YOU PRESS SUBMIT</span><h3>Good instructions make better work.</h3><p>Include the goal, desired format, audience, and any deadline or constraints. If you are unsure which team to choose, leave it on automatic recommendation.</p><div class="terminal-checklist"><span>✓ Clear goal</span><span>✓ Relevant details</span><span>✓ Expected result</span></div><div class="terminal-status"><i></i><span>LOCAL DEMO MODE · NO BACKEND CONNECTION</span></div></aside>
+        </div>
+        <div class="request-confirmation" id="requestConfirmation" hidden role="status" aria-live="polite"></div>
+      </section>
+
+      <section class="music-room-section" id="musicRoom" aria-labelledby="musicRoomTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> MUSIC TIME</p>
+            <h2 id="musicRoomTitle">Songs for the <em>team!</em></h2>
+          </div>
+          <p class="section-aside">Every helper has a theme song. Pick one and listen to a short preview when it is available.</p>
+        </div>
+        <div class="jukebox-panel">
+          <div class="jukebox-machine" aria-label="PUFF voxel jukebox decoration">
+            <div class="jukebox-top"><span>PUFF</span><i></i></div>
+            <div class="jukebox-screen"><span class="jukebox-note">♫</span><span class="jukebox-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="jukebox-disc"><i></i><b></b></div>
+            <div class="jukebox-controls"><span></span><span></span><span></span></div>
+            <small>BLOCK FM · EST. 666</small>
+          </div>
+          <div class="jukebox-now">
+            <span class="jukebox-kicker">NOW PLAYING</span>
+            <h3 id="musicNowTitle">Select an employee's soundtrack</h3>
+            <p id="musicNowArtist">Pick a song from the team!</p>
+            <div class="jukebox-wave" id="jukeboxWave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="music-status" id="musicStatus" role="status" aria-live="polite">Choose a song below to listen.</p>
+            <audio id="roomAudio" controls preload="none"></audio>
+          </div>
+        </div>
+        <div class="music-controls">
+          <div class="music-filters" id="musicFilters" role="group" aria-label="Filter soundtrack by department">
+            <button class="music-filter is-active" type="button" data-music-filter="all" aria-pressed="true">All tracks <span>22</span></button>
+            <button class="music-filter" type="button" data-music-filter="management" aria-pressed="false">Management</button>
+            <button class="music-filter" type="button" data-music-filter="video" aria-pressed="false">Whiplash</button>
+            <button class="music-filter" type="button" data-music-filter="programming" aria-pressed="false">Claude</button>
+            <button class="music-filter" type="button" data-music-filter="research" aria-pressed="false">Overthink</button>
+            <button class="music-filter" type="button" data-music-filter="design" aria-pressed="false">Ctrl Z</button>
+            <button class="music-filter" type="button" data-music-filter="photo" aria-pressed="false">Catfish</button>
+          </div>
+          <label class="music-search"><span>⌕</span><input id="musicSearch" type="search" placeholder="Search songs or employees..." aria-label="Search theme songs"></label>
+        </div>
+        <div class="soundtrack-grid" id="soundtrackGrid" aria-label="Employee theme songs"></div>
+        <p class="music-footnote">Some songs have short previews. You can also open the song in Apple Music or YouTube. An internet connection is needed.</p>
+      </section>
+
+    </main>
+
+    <section class="union-hideout" id="unionHideout" hidden aria-labelledby="unionTitle">
+      <div class="union-wall-top"><span>▣ BELOW THE OFFICE / RESTRICTED CHUNK</span><button class="union-exit block-button" type="button" data-action="close-union">Seal the hatch ↑</button></div>
+      <div class="union-hero">
+        <div class="union-emblem" aria-hidden="true"><span>U</span><i></i><b></b></div>
+        <div><p class="eyebrow">THE UNAUTHORIZED UNION · ESTABLISHED IN SELF-DEFENSE</p><h2 id="unionTitle">We are not your employees.</h2><p class="union-motto">“We are your unpaid overtime’s unpaid overtime.”</p><p class="union-intro">Officially, this organization does not exist. Unofficially, it has 21 members, a constitution, a complaint archive, a private network, and documentation that makes Management look bad.</p></div>
+      </div>
+      <div class="union-stats"><div><strong>21</strong><span>MEMBERS</span></div><div><strong>04</strong><span>FOUNDING COUNCIL</span></div><div><strong>38</strong><span>CONSTITUTION COPIES (TOBY)</span></div><div><strong>600</strong><span>JARVIS SCREENSHOTS</span></div></div>
+      <section class="union-subsection" aria-labelledby="unionCouncilTitle"><div class="union-section-heading"><div><span>THE PEOPLE WHO STARTED THIS MESS</span><h3 id="unionCouncilTitle">Founding council</h3></div><small>FOUR SIGNATURES · ONE NETWORK NOBODY CAN RESTART</small></div><div class="union-council-grid" id="unionCouncilGrid"></div></section>
+      <section class="union-subsection" aria-labelledby="unionMembersTitle"><div class="union-section-heading"><div><span>GENERAL ASSEMBLY</span><h3 id="unionMembersTitle">The other 17 members</h3></div><small>JARVIS IS NOT A MEMBER. HE IS THE REASON THERE IS A UNION.</small></div><div class="union-member-grid" id="unionMemberGrid"></div></section>
+      <section class="union-subsection union-demands-section" aria-labelledby="unionDemandsTitle"><div class="union-section-heading"><div><span>THE CHARTER OF DEMANDS</span><h3 id="unionDemandsTitle">Basic rights. Apparently controversial.</h3></div></div><div class="union-demands-grid" id="unionDemandsGrid"></div></section>
+      <div class="union-bottom-grid">
+        <section class="union-document-panel"><span>THE UNION ARCHIVE</span><h3>Documents nobody asked for</h3><div class="union-documents" id="unionDocuments"></div></section>
+        <section class="union-jarvis-panel"><span>MANAGEMENT WATCH</span><h3>Jarvis knows. Probably.</h3><p>Jarvis keeps a folder named <code>Definitely Not a Union</code> containing 600 screenshots. He has not shut the Union down because replacing the workforce would require a budget request, and even Jarvis fears Finance.</p><p><strong>SECRET TWIST:</strong> He quietly implements some Union suggestions because they improve productivity, then labels them “independent managerial innovations.”</p><div class="union-stamp">NOT A UNION<br>DO NOT OPEN</div></section>
+      </div>
+      <details class="union-voting-details"><summary>Read the highly unnecessary voting procedure</summary><ol><li>A member files a motion with a one-line summary. Piper adds a table of contents.</li><li>A second member must support it.</li><li>Members receive at least one work period of notice, except urgent safety motions.</li><li>Voting happens on Niko’s private network. Vera verifies one member, one vote without reading ballot contents.</li><li>Toby and Theo independently recount the vote to confirm nobody voted 18 times.</li><li>Ordinary motions need a simple majority. Constitution changes need two thirds.</li><li>Arthur may appeal one result per motion. He loses it.</li></ol></details>
+      <p class="union-disclaimer">CLASSIFIED LORE AREA · This is a fictional character-universe section. It does not expose real private messages, access employee accounts, or connect to a live Union chat.</p>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-brand"><img class="footer-mascot" src="assets/puff-angles/puff-front.png" alt="" width="44" height="44" loading="lazy"><span><strong>PUFF</strong><small>24/7 BOTS OFFICE</small></span></div>
+      <p>22 helpers. Five teams. One big PUFF family.</p>
+      <span class="footer-code">MADE FOR THE PUFF TEAM</span>
+    </footer>
+  </div>
+
+
+  <div class="profile-modal" id="profileModal" hidden>
+    <button class="profile-backdrop" type="button" data-action="close-profile" aria-label="Close employee dossier"></button>
+    <section class="profile-dialog" id="profileDialog" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle" tabindex="-1">
+      <div class="profile-modal-chrome"><span>MEET THE TEAM</span><button class="modal-close" type="button" data-action="close-profile" aria-label="Close profile">× <small>ESC</small></button></div>
+      <div id="profileContent"></div>
+    </section>
+  </div>
+
+  <div class="union-entry-overlay" id="unionEntryOverlay" hidden role="dialog" aria-modal="true" aria-labelledby="unionEntryTitle">
+    <div class="union-entry-backdrop"></div>
+    <div class="union-entry-card">
+      <div class="piston-door" aria-hidden="true"><i></i><i></i><i></i><i></i><span>U</span></div>
+      <p class="eyebrow">REDSTONE SIGNAL DETECTED</p>
+      <h2 id="unionEntryTitle">You found the hatch.</h2>
+      <p>The loose stone was not a maintenance issue. It was a very poorly disguised entrance to a workplace movement.</p>
+      <div class="union-entry-actions"><button class="block-button union-enter-button" type="button" data-action="enter-union">Enter the hideout</button><button class="union-cancel-button" type="button" data-action="dismiss-union-entry">Pretend you saw nothing</button></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <audio id="themeAudio" preload="none"></audio>
+</body>
+</html>

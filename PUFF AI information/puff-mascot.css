@@ -1,0 +1,134 @@
+/* PUFF mascot interactions — local sprites, gentle motion, accessible controls. */
+.opening-mascot-wrap { pointer-events: auto !important; cursor: pointer; }
+.opening-cloud-mascot { transition: filter .2s ease, transform .22s ease; }
+.opening-mascot-wrap:hover .opening-cloud-mascot { filter: drop-shadow(0 14px 20px rgba(86, 61, 164, .34)); }
+.opening-mascot-wrap:active .opening-cloud-mascot { transform: scale(.94) rotate(-4deg); }
+
+.puff-buddy-shell {
+  position: fixed;
+  z-index: 92;
+  left: 18px;
+  bottom: 18px;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  width: 104px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate3d(0, 18px, 0) scale(.86);
+  transition: opacity .35s ease, transform .42s cubic-bezier(.2,.8,.2,1);
+}
+body.agency-entered .puff-buddy-shell,
+body:not(.opening-active) .puff-buddy-shell { opacity: 1; pointer-events: auto; transform: translate3d(0,0,0) scale(1); }
+.puff-buddy-button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 92px;
+  height: 82px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  isolation: isolate;
+  -webkit-tap-highlight-color: transparent;
+}
+.puff-buddy-button::before {
+  position: absolute;
+  z-index: -1;
+  inset: 10px 4px 2px;
+  border: 2px solid rgba(196, 155, 255, .55);
+  border-radius: 48% 52% 45% 55%;
+  background: radial-gradient(ellipse, rgba(166, 129, 245, .2), rgba(92, 72, 145, .02) 72%);
+  box-shadow: 0 0 0 5px rgba(173, 143, 247, .07), 0 8px 22px rgba(22, 33, 37, .17);
+  content: "";
+  opacity: .76;
+  transform: scale(.9);
+  transition: transform .25s ease, opacity .25s ease, box-shadow .25s ease;
+}
+.puff-buddy-button::after {
+  position: absolute;
+  z-index: 2;
+  right: 7px;
+  top: 9px;
+  width: 10px;
+  height: 10px;
+  border: 2px solid #fff5c9;
+  background: #ffd76c;
+  box-shadow: 0 0 0 3px rgba(255, 215, 108, .18);
+  content: "";
+  transform: rotate(45deg);
+  opacity: .9;
+}
+.puff-buddy-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 7px 8px rgba(49, 40, 91, .25));
+  animation: puffBuddyFloat 3.6s ease-in-out infinite;
+  transition: filter .25s ease, transform .25s cubic-bezier(.2,.8,.2,1);
+}
+.puff-buddy-button:hover::before,
+.puff-buddy-button:focus-visible::before { opacity: 1; transform: scale(1.04); box-shadow: 0 0 0 7px rgba(173,143,247,.12), 0 10px 24px rgba(22,33,37,.2); }
+.puff-buddy-button:hover .puff-buddy-image,
+.puff-buddy-button:focus-visible .puff-buddy-image { filter: drop-shadow(0 10px 12px rgba(88, 63, 156, .35)); transform: translateY(-5px) rotate(-4deg) scale(1.07); }
+.puff-buddy-button:active .puff-buddy-image { animation: puffBuddyTap .38s ease-out; }
+.puff-buddy-button:focus-visible { outline: 3px solid #ffdd76; outline-offset: 3px; }
+.puff-buddy-bubble {
+  position: relative;
+  max-width: 190px;
+  padding: 9px 12px;
+  border: 2px solid #795bb8;
+  border-radius: 13px 13px 13px 4px;
+  background: linear-gradient(145deg, #fffdf2, #e9e1ff);
+  box-shadow: 0 4px 0 #5d478d, 0 9px 18px rgba(31, 27, 62, .2);
+  color: #514173;
+  font: 800 11px/1.35 var(--sans, "Nunito", sans-serif);
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(7px) scale(.94);
+  transition: opacity .2s ease, transform .22s cubic-bezier(.2,.8,.2,1);
+}
+.puff-buddy-bubble::after {
+  position: absolute;
+  bottom: -7px;
+  left: 17px;
+  width: 10px;
+  height: 10px;
+  border-right: 2px solid #795bb8;
+  border-bottom: 2px solid #795bb8;
+  background: #e9e1ff;
+  content: "";
+  transform: rotate(45deg);
+}
+.puff-buddy-shell.is-chatting .puff-buddy-bubble { opacity: 1; transform: translateY(0) scale(1); }
+.puff-buddy-shell.is-chatting .puff-buddy-button::before { animation: puffBuddyOrbit 1.1s ease-in-out infinite alternate; }
+.puff-buddy-sparkles { position: absolute; inset: 0; pointer-events: none; color: #ffe18a; font-size: 13px; text-shadow: 0 0 8px rgba(255,217,107,.8); }
+.puff-buddy-sparkles i { position: absolute; font-style: normal; animation: puffSparkle 2.8s ease-in-out infinite; }
+.puff-buddy-sparkles i:nth-child(1) { right: 0; top: 17px; }
+.puff-buddy-sparkles i:nth-child(2) { left: 0; top: 27px; animation-delay: -.9s; }
+.puff-buddy-sparkles i:nth-child(3) { right: 12px; bottom: 3px; animation-delay: -1.7s; }
+.puff-buddy-shell.is-celebrating .puff-buddy-button { animation: puffBuddyCelebrate .65s cubic-bezier(.18,.9,.2,1.2); }
+.puff-buddy-shell.is-clicked .puff-buddy-button::before { animation: puffBuddyImpact .42s ease-out; }
+
+@keyframes puffBuddyFloat { 0%,100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-6px) rotate(1.5deg); } }
+@keyframes puffBuddyTap { 0% { transform: scale(1); } 40% { transform: scale(.85,1.12) rotate(-5deg); } 75% { transform: scale(1.06,.94) rotate(3deg); } 100% { transform: scale(1) rotate(0); } }
+@keyframes puffBuddyCelebrate { 0% { transform: rotate(0) scale(1); } 35% { transform: rotate(-10deg) scale(1.15); } 70% { transform: rotate(9deg) scale(1.12); } 100% { transform: rotate(0) scale(1); } }
+@keyframes puffBuddyOrbit { from { transform: scale(.94) rotate(-4deg); } to { transform: scale(1.08) rotate(4deg); } }
+@keyframes puffBuddyImpact { 0% { transform: scale(.9); } 45% { transform: scale(1.16); } 100% { transform: scale(1); } }
+@keyframes puffSparkle { 0%,100% { opacity: .2; transform: scale(.65) rotate(0); } 50% { opacity: 1; transform: scale(1.15) rotate(45deg); } }
+
+/* Keep the mascot clear of the world controls and smaller on phones. */
+@media (max-width: 700px) {
+  .puff-buddy-shell { left: 7px; bottom: 10px; width: 78px; }
+  .puff-buddy-button { width: 72px; height: 65px; }
+  .puff-buddy-bubble { max-width: 154px; padding: 7px 9px; font-size: 10px; }
+  .puff-buddy-sparkles { font-size: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .puff-buddy-image, .puff-buddy-sparkles i, .puff-buddy-shell.is-chatting .puff-buddy-button::before { animation: none !important; }
+  .puff-buddy-shell, .puff-buddy-bubble, .puff-buddy-image { transition: none !important; }
+}
